@@ -1,0 +1,5 @@
+{
+  "project": "modular-software-kit",
+  "default_license": "MIT",
+  "supported_os": ["windows", "macos", "linux"]
+}

@@ -1,0 +1,2 @@
+# modular-software-kit prioritizes the Python 3.10+ standard library.
+# Add third-party runtime dependencies here only when strictly required.
